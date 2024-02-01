@@ -25,7 +25,7 @@ I use it instead of Siteimprove, as I already have it installed in my Chrome
 
 ### Summary
 
-Looks like the AXE report is the most accurate because there is the ability to choose WCAG version and standard level (WCAG 2.1 AA). Also, it's possible to filter issues by different levels (8 critical, 8 serious). On the other hand Wave has nice UI presentation and it's possible to interact with the issue and see them directly on the page, but it shows to many issue, even for elements which are not visible.
+Looks like the AXE report is the most accurate because there is the ability to choose WCAG version and standard level (WCAG 2.1 AA). Also, it's possible to filter issues by different levels (8 critical, 8 serious). On the other hand Wave has nice UI presentation and it's possible to interact with the issue and see them directly on the page, but it shows too many issues, even for elements which are not visible.
 
 ## Testing with VoiceOver
 
