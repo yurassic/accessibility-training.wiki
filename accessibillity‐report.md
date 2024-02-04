@@ -17,6 +17,7 @@ Also, here is part of accessibility tree in Chrome:
 I use it instead of Siteimprove, as I already have it installed in my Chrome
 
 <img width="1504" alt="Screenshot 2024-01-30 at 22 33 52" src="https://github.com/yurassic/accessibility-training/assets/10263616/b9e29bc1-3e38-4363-a20e-7860f93d1193">
+<img width="982" alt="Screenshot 2024-02-04 at 16 55 14" src="https://github.com/yurassic/accessibility-training/assets/10263616/09e64b41-f615-4531-82e9-b591e79f97d4">
 
 
 ### Wave plugin in Google Chrome
